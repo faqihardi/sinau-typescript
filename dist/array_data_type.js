@@ -1,0 +1,10 @@
+let array;
+array = [1, 2, 3, 4, 5];
+console.log(array);
+let array2;
+array2 = ["Faqih", "Ardiansyah"];
+console.log(array2);
+let array3;
+array3 = [1, "Faqih Ardi", true];
+console.log(array3);
+export {};
